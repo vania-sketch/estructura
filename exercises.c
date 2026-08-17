@@ -136,7 +136,7 @@ int parentesisBalanceados(char *cadena) {
       {
          if (*actual == '(' || *actual == '[' || *actual == '{')
          {
-            push(pila, actual)
+            push(pila, actual);
          }
 
          else if (*actual == ')' || *actual == ']' || *actual == '}')
