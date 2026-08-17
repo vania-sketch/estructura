@@ -125,3 +125,13 @@ Mon Aug 17 02:59:19 AM UTC 2026:
  tests:  4|1
 total_score: 50/70
 20ea165
+Mon Aug 17 03:08:00 AM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:105:19: error: invalid use of incomplete typedef ‘Stack’ {aka ‘List’}
+  105 |    Stack* P_aux = *create_stack();
+      |                   ^
+e3e3d72
