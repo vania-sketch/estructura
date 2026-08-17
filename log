@@ -158,3 +158,16 @@ exercises.c:149:105: error: multi-character character constant [-Werror=multicha
       |                                                                                                         ^~~~
 cc1: all warnings being treated as errors
 f676c66
+Mon Aug 17 03:22:18 AM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:139:31: error: expected ‘;’ before ‘}’ token
+  139 |             push(pila, actual)
+      |                               ^
+      |                               ;
+  140 |          }
+      |          ~                     
+675e801

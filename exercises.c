@@ -146,7 +146,7 @@ int parentesisBalanceados(char *cadena) {
                return 0;
             }
             char *ultimo = top(pila);
-            if ((*ultimo == '(' && *actual == ')') || (*ultimo == '{' && *actual == '}') || (*ultimo == '([' && *actual == ']'))
+            if ((*ultimo == '(' && *actual == ')') || (*ultimo == '{' && *actual == '}') || (*ultimo == '[' && *actual == ']'))
             {
                pop(pila);
             }
