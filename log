@@ -54,3 +54,18 @@ exercises.c:67:27: error: expected ‘;’ before ‘next’
    68 |          next(L);
       |          ~~~~              
 69defba
+Mon Aug 17 02:39:52 AM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘sumaLista’:
+exercises.c:68:10: error: statement with no effect [-Werror=unused-value]
+   68 |          elemento next(L);
+      |          ^~~~~~~~
+exercises.c:68:18: error: expected ‘;’ before ‘next’
+   68 |          elemento next(L);
+      |                  ^~~~~
+      |                  ;
+cc1: all warnings being treated as errors
+6cf596a
