@@ -141,7 +141,7 @@ int parentesisBalanceados(char *cadena) {
 
          else if (*actual == ')' || *actual == ']' || *actual == '}')
          {
-            if (top(pila) != NULL)
+            if (top(pila) == NULL)
             {
                return 0;
             }
