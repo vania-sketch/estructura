@@ -43,9 +43,10 @@ Al finalizar retorna la lista creada.
 
 List* crea_lista() {
    List* L = create_list();
-   for (int i = 0 ; i < 10 ; i++)
+   for (int i = 1 ; i <= 10 ; i++)
       {
          int* elemento = malloc(sizeof(int));
+         *elemento = i;
          pushBack(L, elemento);
          
       }
@@ -58,6 +59,8 @@ Crea una función que reciba una lista de enteros (int*) y
 retorne la suma de sus elementos.
 */
 int sumaLista(List *L) {
+
+   while
    return 0;
 }
 

@@ -8,3 +8,18 @@ Mon Aug 17 01:56:54 AM UTC 2026:
  tests:  0|5
 total_score: 0/70
 21ee89f
+Mon Aug 17 02:02:33 AM UTC 2026: 
+ exercises.c | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘sumaLista’:
+exercises.c:64:4: error: expected ‘(’ before ‘return’
+   64 |    return 0;
+      |    ^~~~~~
+      |    (
+exercises.c:65:1: error: control reaches end of non-void function [-Werror=return-type]
+   65 | }
+      | ^
+cc1: all warnings being treated as errors
+61c9685
