@@ -23,3 +23,21 @@ exercises.c:65:1: error: control reaches end of non-void function [-Werror=retur
       | ^
 cc1: all warnings being treated as errors
 61c9685
+Mon Aug 17 02:36:44 AM UTC 2026: 
+ exercises.c | 10 ++++++++--
+ 1 file changed, 8 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘sumaLista’:
+exercises.c:64:20: error: implicit declaration of function ‘fist’; did you mean ‘first’? [-Wimplicit-function-declaration]
+   64 |    int* elemento = fist(L);
+      |                    ^~~~
+      |                    first
+exercises.c:64:20: error: initialization of ‘int *’ from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+exercises.c:67:27: error: expected ‘;’ before ‘next’
+   67 |          suma += *elemento
+      |                           ^
+      |                           ;
+   68 |          next(L);
+      |          ~~~~              
+60e43fb
