@@ -141,3 +141,20 @@ Mon Aug 17 03:08:19 AM UTC 2026:
  tests:  4|1
 total_score: 50/70
 165fe26
+Mon Aug 17 03:21:44 AM UTC 2026: 
+ exercises.c | 34 +++++++++++++++++++++++++++++++++-
+ 1 file changed, 33 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:139:31: error: expected ‘;’ before ‘}’ token
+  139 |             push(pila, actual)
+      |                               ^
+      |                               ;
+  140 |          }
+      |          ~                     
+exercises.c:149:105: error: multi-character character constant [-Werror=multichar]
+  149 |             if ((*ultimo == '(' && *actual == ')') || (*ultimo == '{' && *actual == '}') || (*ultimo == '([' && *actual == ']'))
+      |                                                                                                         ^~~~
+cc1: all warnings being treated as errors
+f676c66
